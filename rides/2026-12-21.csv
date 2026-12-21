@@ -1,3 +1,4 @@
 ts,src,net,pred_total,pred_move_raw,pred_wait,pred_per_hour,act_move,act_wait,act_total,act_per_hour,rush,left_warn,from,to
 2026-12-21 05:53,UKLON,292.3,31.1,23.1,6.0,563.9,14.5,0.8,15.4,1141.9,0,0,"Mykoly Bazhana Avenue","Velyka Kytaivska Street"
 2026-12-21 06:30,UKLON,247.9,29.8,21.8,6.0,498.6,18.1,1.8,19.9,748.2,0,0,"Голосіївська Вулиця","Києво-печерська Лавра, Нижня Лавра"
+2026-12-21 10:37,BOLT,242.4,29.0,21.0,6.0,500.8,3.9,0.8,4.8,3057.7,0,0,"вулиця Гетьмана Павла Бута","Главный въезд, Медгородок"
