@@ -1,0 +1,2 @@
+ts,src,net,pred_total,pred_move_raw,pred_wait,pred_per_hour,act_move,act_wait,act_total,act_per_hour,rush,left_warn,from,to,waze_pick,waze_trip,paid,from_d,to_d,end
+2026-12-22 06:07,UKLON,558.7,43.3,35.3,6.0,773.4,40.7,6.7,47.3,708.5,0,0,"Бориса Гмирі Вулиця","Садова Вулиця",4.0,24.0,767.0,"Осокорки Гмирі","Майдан",06:54
