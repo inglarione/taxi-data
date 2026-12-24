@@ -1,2 +1,3 @@
 ts,src,net,pred_total,pred_move_raw,pred_wait,pred_per_hour,act_move,act_wait,act_total,act_per_hour,rush,left_warn,from,to,waze_pick,waze_trip,paid,from_d,to_d,end,pred_pick,act_pick,pred_trip,act_trip,stops,earned,status
 2026-12-24 05:15,UKLON,321.8,29.1,23.1,4.0,663.8,24.1,4.1,28.2,685.0,0,0,"Borysa Hmyri Street","Dmytrivska Street",,13.0,340.0,"Осокорки Гмирі","Цирк",05:43,3.0,12.0,21.0,12.1,0,,ok
+2026-12-24 05:44,UKLON,255.0,22.9,16.9,4.0,656.3,,,45.9,333.1,0,0,"Бориса Гмирі Вулиця","Трц Океан Плаза",4.0,26.0,814.0,"Осокорки Гмирі","М Либідська",06:30,1.0,,16.0,,0,255.0,restored
