@@ -1,0 +1,2 @@
+ts,src,net,pred_total,pred_move_raw,pred_wait,pred_per_hour,act_move,act_wait,act_total,act_per_hour,rush,left_warn,from,to,waze_pick,waze_trip,paid,from_d,to_d,end,pred_pick,act_pick,pred_trip,act_trip,stops,earned,status
+2026-12-27 08:55,UKLON,253.1,40.7,45.0,1.0,373.5,,,7.1,2128.3,0,0,"Садова Вулиця","Василя Порика Проспект",,,367.0,"Берковець Сади","Виноградар",09:03,29.0,,9.0,7.1,0,,ok
