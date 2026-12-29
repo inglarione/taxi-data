@@ -1,0 +1,2 @@
+time,weekday,src,from,to,net,gross,pick_km,trip_km,net_per_km,per_hour,level,rush,traffic,listed,left_drop
+2026-12-29 09:11,2,UKLON,"Голосіїв","Корчувате",204.4,280.0,28.1,7.2,5.8,188.3,RED,1,1.5,0,0
