@@ -1,0 +1,2 @@
+ts,src,net,pred_total,pred_move_raw,pred_wait,pred_per_hour,act_move,act_wait,act_total,act_per_hour,rush,left_warn,from,to,waze_pick,waze_trip,paid,from_d,to_d,end,pred_pick,act_pick,pred_trip,act_trip,stops,earned,status
+2026-12-31 07:43,UKLON,450.0,31.2,33.5,1.0,864.2,20.6,0.5,21.0,1283.4,1,0,"Єлизавети Чавдар Вулиця","Ростиславська Вулиця",,28.0,,"Осокорки Чавдар","Зоопарк",08:04,1.0,1.3,27.0,19.3,0,450.0,ok
